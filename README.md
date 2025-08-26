@@ -65,3 +65,4 @@ services/
 ---
 
 **Assignment coverage:** Modular components, separation of concerns, DRY helpers, error/loading states, and Tailwind-based clean UI.
+"# Next-js" 
